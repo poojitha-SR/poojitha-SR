@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 302" width="900" height="302" role="img" aria-labelledby="t d">
+  <title id="t">Technical interests</title>
+  <desc id="d">Primary interests: Python programming, cybersecurity, artificial intelligence, software development. Also exploring: application security, problem solving, emerging technologies, practical project development. Areas of learning, not expertise.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1020"/><stop offset="1" stop-color="#111827"/></linearGradient>
+    <radialGradient id="gc" cx="0.95" cy="0" r="0.6"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.14"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gv" cx="0" cy="1" r="0.6"><stop offset="0" stop-color="#A78BFA" stop-opacity="0.12"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#22D3EE" stroke-opacity="0.05"/></pattern>
+    <clipPath id="r"><rect width="900" height="302" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+    <rect width="900" height="302" fill="url(#bg)"/><rect width="900" height="302" fill="url(#grid)"/>
+    <rect width="900" height="302" fill="url(#gc)"/><rect width="900" height="302" fill="url(#gv)"/>
+    <text x="32" y="44" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#22D3EE" letter-spacing="2">PRIMARY INTERESTS</text>
+    <text x="868" y="44" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#6E7681">areas I am learning · not expertise</text>
+    <rect x="32" y="62" width="199" height="132" rx="12" fill="#0D1117" fill-opacity="0.65" stroke="#30363D"/>
+    <rect x="52" y="62" width="36" height="2" fill="#22D3EE"/>
+    <g transform="translate(52 84)" fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="1" width="38" height="38" rx="9"/><text x="20" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#22D3EE" stroke="none">py</text></g>
+    <text x="52" y="154" font-size="17" font-weight="700" fill="#E6EDF3">Python</text>
+    <text x="52" y="176" font-size="14" fill="#94A3B8">Programming</text>
+    <rect x="244" y="62" width="199" height="132" rx="12" fill="#0D1117" fill-opacity="0.65" stroke="#30363D"/>
+    <rect x="264" y="62" width="36" height="2" fill="#A78BFA"/>
+    <g transform="translate(264 84)" fill="none" stroke="#A78BFA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 3 L35 9 V19 C35 28 28.5 34.5 20 37 C11.5 34.5 5 28 5 19 V9 Z"/><path d="M14 20 L18.5 24.5 L26.5 15.5"/></g>
+    <text x="264" y="154" font-size="17" font-weight="700" fill="#E6EDF3">Cybersecurity</text>
+    <text x="264" y="176" font-size="14" fill="#94A3B8">Learning the concepts</text>
+    <rect x="456" y="62" width="199" height="132" rx="12" fill="#0D1117" fill-opacity="0.65" stroke="#30363D"/>
+    <rect x="476" y="62" width="36" height="2" fill="#22D3EE"/>
+    <g transform="translate(476 84)" fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 10 L20 20 L32 10 M8 30 L20 20 L32 30 M8 10 L8 30 M32 10 L32 30"/><circle cx="8" cy="10" r="3.5" fill="#0D1117"/><circle cx="32" cy="10" r="3.5" fill="#0D1117"/><circle cx="8" cy="30" r="3.5" fill="#0D1117"/><circle cx="32" cy="30" r="3.5" fill="#0D1117"/><circle cx="20" cy="20" r="5" fill="#22D3EE" stroke="none"/></g>
+    <text x="476" y="154" font-size="17" font-weight="700" fill="#E6EDF3">Artificial</text>
+    <text x="476" y="176" font-size="14" fill="#94A3B8">Intelligence</text>
+    <rect x="668" y="62" width="199" height="132" rx="12" fill="#0D1117" fill-opacity="0.65" stroke="#30363D"/>
+    <rect x="688" y="62" width="36" height="2" fill="#A78BFA"/>
+    <g transform="translate(688 84)" fill="none" stroke="#A78BFA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 11 L4 20 L13 29 M27 11 L36 20 L27 29 M23 7 L17 33"/></g>
+    <text x="688" y="154" font-size="17" font-weight="700" fill="#E6EDF3">Software</text>
+    <text x="688" y="176" font-size="14" fill="#94A3B8">Development</text>
+    <text x="32" y="236" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#A78BFA" letter-spacing="2">ALSO EXPLORING</text>
+    <rect x="32" y="252" width="180" height="30" rx="15" fill="#22D3EE" fill-opacity="0.08" stroke="#22D3EE" stroke-opacity="0.45"/>
+    <text x="122.0" y="271.5" text-anchor="middle" font-size="13.5" fill="#C9D1D9">Application Security</text>
+    <rect x="222" y="252" width="142" height="30" rx="15" fill="#A78BFA" fill-opacity="0.08" stroke="#A78BFA" stroke-opacity="0.45"/>
+    <text x="293.0" y="271.5" text-anchor="middle" font-size="13.5" fill="#C9D1D9">Problem Solving</text>
+    <rect x="374" y="252" width="187" height="30" rx="15" fill="#22D3EE" fill-opacity="0.08" stroke="#22D3EE" stroke-opacity="0.45"/>
+    <text x="467.5" y="271.5" text-anchor="middle" font-size="13.5" fill="#C9D1D9">Emerging Technologies</text>
+    <rect x="571" y="252" width="248" height="30" rx="15" fill="#A78BFA" fill-opacity="0.08" stroke="#A78BFA" stroke-opacity="0.45"/>
+    <text x="695.0" y="271.5" text-anchor="middle" font-size="13.5" fill="#C9D1D9">Practical Project Development</text>
+
+    <rect x="0.5" y="0.5" width="899" height="301" rx="16" fill="none" stroke="#30363D"/>
+  </g>
+</svg>

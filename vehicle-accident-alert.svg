@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img" aria-labelledby="t d">
+  <title id="t">Vehicle Accident Detection and Emergency Alert System</title>
+  <desc id="d">Project idea, proposal stage, not yet implemented</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.92" cy="0.05" r="0.7">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="1" r="0.6">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#22D3EE" stroke-opacity="0.05"/>
+    </pattern>
+    <clipPath id="r"><rect width="640" height="320" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#r)" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+    <rect width="640" height="320" fill="url(#bg)"/>
+    <rect width="640" height="320" fill="url(#grid)"/>
+    <rect width="640" height="320" fill="url(#glow)"/>
+    <rect width="640" height="320" fill="url(#glow2)"/>
+
+    <!-- top accent bar -->
+    <rect width="640" height="3" fill="url(#accent)"/>
+
+    <!-- language glyph -->
+    <text x="560" y="150" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="120" font-weight="700" fill="#A78BFA" fill-opacity="0.09">!</text>
+
+    <!-- kicker -->
+    <text x="40" y="58" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#A78BFA" letter-spacing="2">PROJECT IDEA</text>
+
+    <!-- title -->
+    <text x="38" y="106" font-size="30" font-weight="700" fill="#E6EDF3" letter-spacing="-0.5">Vehicle Accident Detection</text>
+
+    <!-- slug -->
+    <text x="40" y="136" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#6E7681">and Emergency Alert System</text>
+
+    <!-- description -->
+    <text x="40" y="182" font-size="16" fill="#C9D1D9">A proposed system to detect vehicle accidents</text>
+    <text x="40" y="206" font-size="16" fill="#C9D1D9">and send emergency alerts.</text>
+
+    <!-- divider -->
+    <rect x="40" y="236" width="560" height="1" fill="#30363D"/>
+
+    <!-- status chip (dashed = not yet built) -->
+    <g transform="translate(40 256)">
+      <rect width="236" height="26" rx="13" fill="#A78BFA" fill-opacity="0.08" stroke="#A78BFA" stroke-opacity="0.6" stroke-dasharray="4 3"/>
+      <circle cx="16" cy="13" r="3.5" fill="none" stroke="#A78BFA" stroke-width="1.5"/>
+      <text x="28" y="17.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" fill="#A78BFA">PROPOSAL · NOT YET BUILT</text>
+    </g>
+
+    <!-- no repository link until code exists -->
+
+    <rect x="0.5" y="0.5" width="639" height="319" rx="16" fill="none" stroke="#30363D"/>
+  </g>
+</svg>
